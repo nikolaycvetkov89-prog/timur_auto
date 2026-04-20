@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Пригон авто под ключ — Тимур</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0e0e0e;
+    color: #fff;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1, h2 {
+    margin-bottom: 20px;
+}
+
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)),
+    url('https://images.unsplash.com/photo-1503376780353-7e6692767b70') center/cover;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.hero p {
+    margin: 15px 0;
+    color: #ccc;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 25px;
+    background: gold;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ffd700;
+}
+
+.section {
+    padding: 60px 20px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 250px;
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.steps {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.step {
+    flex: 1;
+    min-width: 200px;
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.about {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.about img {
+    max-width: 300px;
+    border-radius: 10px;
+}
+
+.form {
+    background: #1a1a1a;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+}
+
+@media(max-width: 768px) {
+    .hero h1 {
+        font-size: 28px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+<div class="container hero-content">
+<h1>Пригон авто под ключ из любой страны</h1>
+<p>Подберу, куплю, доставлю и оформлю авто максимально выгодно</p>
+<p><strong>Экономия до 30% от рынка</strong></p>
+<a href="#form" class="btn">Рассчитать стоимость</a>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="section">
+<div class="container about">
+<img src="your-photo.jpg" alt="Тимур">
+<div>
+<h2>Тимур — эксперт по авто</h2>
+<p>Более 5 лет на рынке. Знаю о машинах всё и подбираю лучшие варианты под бюджет клиента.</p>
+<ul>
+<li>✔ Любые страны и марки</li>
+<li>✔ Полное сопровождение</li>
+<li>✔ Честные цены без скрытых платежей</li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- BENEFITS -->
+<section class="section">
+<div class="container">
+<h2>Почему это выгодно</h2>
+<div class="cards">
+<div class="card">
+<h3>Дешевле рынка</h3>
+<p>Экономия до 30% за счёт покупки напрямую</p>
+</div>
+<div class="card">
+<h3>Большой выбор</h3>
+<p>Доступ ко всем рынкам: Европа, США, Азия</p>
+</div>
+<div class="card">
+<h3>Без рисков</h3>
+<p>Проверка авто и полное сопровождение</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- STEPS -->
+<section class="section">
+<div class="container">
+<h2>Как это работает</h2>
+<div class="steps">
+<div class="step">1. Оставляешь заявку</div>
+<div class="step">2. Подбираем авто</div>
+<div class="step">3. Покупка и доставка</div>
+<div class="step">4. Растаможка и оформление</div>
+</div>
+</div>
+</section>
+
+<!-- FORM -->
+<section class="section" id="form">
+<div class="container">
+<h2>Оставить заявку</h2>
+<div class="form">
+<input type="text" placeholder="Ваше имя">
+<input type="tel" placeholder="Телефон / Telegram">
+<a href="#" class="btn">Отправить заявку</a>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>© 2026 Тимур | Авто под ключ</p>
+</footer>
+
+</body>
+</html>
